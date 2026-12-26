@@ -1,0 +1,6 @@
+{
+  "name": "SIDS – Smart Daily Planner",
+  "description": "Plan Your Day. Achieve Your Goals. A modern dark-mode productivity planner with goals, smart alarms, task manager, calendar, habit streaks, Pomodoro timer, analytics, and notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
